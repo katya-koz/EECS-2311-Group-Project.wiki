@@ -10,8 +10,7 @@
 ## How to use 
 Pawfect Pairs is a designed to enable prospective dog adopters to view and like dogs. Upon opening, to sign up, press username and password credentials and enter the sign up button. 
  Then enter the credentials again and press log in!
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/161f1829-aa26-4dfe-b75e-50bc3b796322)
-
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/d5197afa-6312-47a1-bef7-9372dd56e122)
 Next you can peruse, like and swipe left and right between the dogs. 
 ![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/93cafbd5-fcce-4595-bef1-3e8c5eccedc9)
 
