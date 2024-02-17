@@ -75,9 +75,10 @@ Major Source Code Files:
 
 
 ## Architecture
-
+The following is a link to view our UML.
 https://lucid.app/lucidchart/fb4932be-8559-4b62-8f66-adfd7b8a6d0a/edit?viewport_loc=-1732%2C-1919%2C6507%2C3593%2C0_0&invitationId=inv_6b2bb8e9-669e-420d-b6d5-6ad9f2dd9716
 
+Some screenshots of our UML:
 <img width="579" alt="image" src="https://github.com/Isaiahak/EECS-2311-Group-Project/assets/114191951/5b74bf0e-b2b8-4a24-b07c-ef23e4a30008">
 <img width="656" alt="image" src="https://github.com/Isaiahak/EECS-2311-Group-Project/assets/114191951/1100bd55-4f36-4e2b-9460-9acdfb2876be">
 <img width="681" alt="image" src="https://github.com/Isaiahak/EECS-2311-Group-Project/assets/114191951/59464504-320c-4ea8-af6b-e94a22fae883">
