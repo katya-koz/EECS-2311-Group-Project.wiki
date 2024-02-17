@@ -38,18 +38,18 @@ Packages:
 > > > * poster: contains codes related to the dog poster part of the application
 > > > * tag: contains codes related to tags that are to be added to the dogs
 > > > * user: contains codes related to user management.
-* guicontrol: contains the GUI component that controls the behaviour of the user interface related to dog profiles.
-* guilayout: contains the GUI component for handling user login, managing various scenes related to dog and poster profiles, and representing user profiles. Images of dogs are also included here.
-* lib: contains the libraries we need for our application. Specifically JavaFX and its jar files.
-* src:
-* backend: 
-* dog: contains crucial components related to the dogs and their  characteristics in our application. 
-* poster: contains codes related to the dog poster part of the application
-* tag: contains codes related to tags that are to be added to the dogs
-* user: contains codes related to user management.
-* guicontrol: contains the GUI component that controls the behaviour of the user interface related to dog profiles.
-* guilayout: contains the GUI component for handling user login, managing various scenes related to dog and poster profiles, and representing user profiles. Images of dogs are also included here.
-* lib: contains the libraries we need for our application. Specifically JavaFX and its jar files.
+> > * guicontrol: contains the GUI component that controls the behaviour of the user interface related to dog profiles.
+> > * guilayout: contains the GUI component for handling user login, managing various scenes related to dog and poster profiles, and representing user profiles. Images of dogs are also included here.
+> > * lib: contains the libraries we need for our application. Specifically JavaFX and its jar files.
+> * src:
+> > * backend: 
+> > > * dog: contains crucial components related to the dogs and their  characteristics in our application. 
+> > > * poster: contains codes related to the dog poster part of the application
+> > > * tag: contains codes related to tags that are to be added to the dogs
+> > > * user: contains codes related to user management.
+> > * guicontrol: contains the GUI component that controls the behaviour of the user interface related to dog profiles.
+> > * guilayout: contains the GUI component for handling user login, managing various scenes related to dog and poster profiles, and representing user profiles. Images of dogs are also included here.
+> > * lib: contains the libraries we need for our application. Specifically JavaFX and its jar files.
 * Test/backend/dog: contains some testing files for our code
 
 File:
