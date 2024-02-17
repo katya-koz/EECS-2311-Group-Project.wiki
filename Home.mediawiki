@@ -1,7 +1,7 @@
 - [How to use](#how-to-use)
 - [Folders and Organization](#folders-and-organization)
 - [Architecture](#architecture)
-
+{:toc max_level=3 }
 
 
 ## How to use 
