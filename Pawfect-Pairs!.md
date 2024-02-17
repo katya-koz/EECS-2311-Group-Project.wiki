@@ -65,7 +65,6 @@ File:
 
 Major Source Code Files:
 * Attribute.class
-* AttributeTest.class
 * Breed.class
 * Dog.class
 * DogList.class
