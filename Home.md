@@ -1,7 +1,9 @@
 - [How to use](#how-to-use)
 - [Folders and Organization](#folders-and-organization)
 - [Architecture](#architecture)
-{:toc max_level=3 }
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 
 ## How to use 
