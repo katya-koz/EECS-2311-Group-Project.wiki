@@ -69,7 +69,6 @@ Major Source Code Files:
 * Breed.class
 * Dog.class
 * DogList.class
-* DogTest.class
 * EnergyLevel.class
 
 
