@@ -76,6 +76,7 @@ Major Source Code Files:
 
 ## Architecture
 The following is a link to view our UML.
+
 https://lucid.app/lucidchart/fb4932be-8559-4b62-8f66-adfd7b8a6d0a/edit?viewport_loc=-1732%2C-1919%2C6507%2C3593%2C0_0&invitationId=inv_6b2bb8e9-669e-420d-b6d5-6ad9f2dd9716
 
 Some screenshots of our UML:
