@@ -1,5 +1,5 @@
 
-**### Table of Contents**
+### **Table of Contents**
 - [How to use](#how-to-use)
 - [Folders and Organization](#folders-and-organization)
 - [Architecture](#architecture)
