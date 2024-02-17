@@ -1,8 +1,9 @@
+
+**### Table of Contents**
 - [How to use](#how-to-use)
 - [Folders and Organization](#folders-and-organization)
 - [Architecture](#architecture)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
 
