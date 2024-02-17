@@ -3,7 +3,6 @@
 - [How to use](#how-to-use)
 - [Folders and Organization](#folders-and-organization)
 - [Architecture](#architecture)
-![Picture2](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/54867ca4-43df-4913-8a60-7a0f14a9154d)
 
 
 
@@ -14,6 +13,8 @@ Pawfect Pairs is a designed to enable prospective dog adopters to view and like 
 ![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/1b8c9693-b6cc-4278-97e0-8ff369dab61a)
 
  Then enter the credentials again and press log in!
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/161f1829-aa26-4dfe-b75e-50bc3b796322)
+
 Next you can peruse, like and swipe left and right between the dogs. 
 
 ## Folders and Organization
