@@ -29,15 +29,15 @@ Packages:
 > * ITR1: this document contains the intro for this package.
 > * UML Diagram - EECS2311.pdf: this document contains a UML diagram that describes the structure of our project.
 * Meeting Logs:
-* Meeting Logs: this document contains the intro for this package
-* Log.txt: this document contains a meeting/working log of our team/each member that is constantly being updated.
+> * Meeting Logs: this document contains the intro for this package
+> * Log.txt: this document contains a meeting/working log of our team/each member that is constantly being updated.
 * Pawfect Pairs:
-* bin:
-* backend:
-* dog: contains crucial components related to the dogs and their  characteristics in our application. 
-* poster: contains codes related to the dog poster part of the application
-* tag: contains codes related to tags that are to be added to the dogs
-* user: contains codes related to user management.
+> * bin:
+> > * backend:
+> > > * dog: contains crucial components related to the dogs and their  characteristics in our application. 
+> > > * poster: contains codes related to the dog poster part of the application
+> > > * tag: contains codes related to tags that are to be added to the dogs
+> > > * user: contains codes related to user management.
 * guicontrol: contains the GUI component that controls the behaviour of the user interface related to dog profiles.
 * guilayout: contains the GUI component for handling user login, managing various scenes related to dog and poster profiles, and representing user profiles. Images of dogs are also included here.
 * lib: contains the libraries we need for our application. Specifically JavaFX and its jar files.
