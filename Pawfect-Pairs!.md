@@ -3,6 +3,7 @@
 - [How to use](#how-to-use)
 - [Folders and Organization](#folders-and-organization)
 - [Architecture](#architecture)
+![Picture2](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/54867ca4-43df-4913-8a60-7a0f14a9154d)
 
 
 
