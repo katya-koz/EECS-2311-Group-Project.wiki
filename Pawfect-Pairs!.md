@@ -11,8 +11,7 @@
 Pawfect Pairs is a designed to enable prospective dog adopters to view and like dogs. Upon opening, to sign up, press username and password credentials and enter the sign up button. 
  Then enter the credentials again and press log in!
 
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/d5197afa-6312-47a1-bef7-9372dd56e122)
-
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/c77bba9f-2155-4742-8600-2a33e5dec2ff)
 Next you can peruse, like and swipe left and right between the dogs. 
 
 ![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/93cafbd5-fcce-4595-bef1-3e8c5eccedc9)
