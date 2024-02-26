@@ -16,7 +16,10 @@ Pawfect Pairs is a designed to enable prospective dog adopters to view and like 
 
 Next you can peruse, like and swipe left and right between the dogs. 
 
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/93cafbd5-fcce-4595-bef1-3e8c5eccedc9)
+
+
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/898ac739-ff82-43bc-969b-7b49fb56d92c)
+
 
 Your liked dogs appear as so: 
 
