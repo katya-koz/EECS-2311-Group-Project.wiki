@@ -80,7 +80,7 @@ Major Source Code Files:
 
 
 ## Architecture
-The architecture sketch and UML diagrams can be viewed in the following links.
+The iteration 1 architecture sketch and iteration 2 UML diagrams can be viewed in the following links. 
 
 https://lucid.app/lucidchart/fb4932be-8559-4b62-8f66-adfd7b8a6d0a/edit?viewport_loc=-1732%2C-1919%2C6507%2C3593%2C0_0&invitationId=inv_6b2bb8e9-669e-420d-b6d5-6ad9f2dd9716
 
