@@ -80,6 +80,7 @@ Major Source Code Files:
 
 
 ## Architecture
-The following is a link to view our architecture sketch and UML.
+The architecture sketch and UML diagrams can be viewed in the following links.
 
 https://lucid.app/lucidchart/fb4932be-8559-4b62-8f66-adfd7b8a6d0a/edit?viewport_loc=-1732%2C-1919%2C6507%2C3593%2C0_0&invitationId=inv_6b2bb8e9-669e-420d-b6d5-6ad9f2dd9716
+https://lucid.app/lucidchart/de8647f7-5f05-497b-8531-29ee26e8938f/edit?viewport_loc=-1015%2C-176%2C2869%2C1327%2C0_0&invitationId=inv_4bae584d-ff4c-43fa-8df0-e71436bbf9ae 
