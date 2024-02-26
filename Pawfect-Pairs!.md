@@ -88,3 +88,5 @@ https://lucid.app/lucidchart/de8647f7-5f05-497b-8531-29ee26e8938f/edit?viewport_
 
 ![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/bd935d4f-4067-4743-8e15-ef796d9ced87)
 
+file:///C:/Users/khali/Downloads/EECS_2311_UML_Diagram_Delivery_1.pdf
+
