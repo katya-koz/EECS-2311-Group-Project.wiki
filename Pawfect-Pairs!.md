@@ -22,12 +22,13 @@ Next you can peruse, like and swipe left and right between the dogs.
 
 
 Your liked dogs appear as so: 
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/f4ec22e4-4d8c-49c7-9314-a56dbc2ac717)
 
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/d13ec7a8-79f9-4d7c-9ee3-a1c4cdd22414)
+
 
 And you can view a poster and their dogs like so, 
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/d13ec7a8-79f9-4d7c-9ee3-a1c4cdd22414)
 
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/f4ec22e4-4d8c-49c7-9314-a56dbc2ac717)
 
 
 ## Folders and Organization
