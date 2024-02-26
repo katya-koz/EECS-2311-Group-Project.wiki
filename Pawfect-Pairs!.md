@@ -32,6 +32,9 @@ And you can view a poster and their dogs like so,
 And select user preferences here 
 ![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/f9bdcaf1-5d79-4334-a6a7-b90d6f94e538)
 
+Once you've liked all dogs you will see the following, 
+
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/f22f1469-1176-4ad1-abd6-5ff463047b13)
 
 
 ## Folders and Organization
