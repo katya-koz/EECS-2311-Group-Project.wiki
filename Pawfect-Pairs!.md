@@ -29,7 +29,7 @@ Your liked dogs appear as so:
 And you can view a poster and their dogs like so, 
 ![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/a6a6ce60-d119-479e-ade6-3f19baa12013)
 
-And select user preferences here 
+And select user preferences here, 
 ![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/f9bdcaf1-5d79-4334-a6a7-b90d6f94e538)
 
 Once you've liked all dogs you will see the following, 
