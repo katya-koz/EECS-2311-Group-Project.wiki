@@ -27,8 +27,7 @@ Your liked dogs appear as so:
 
 
 And you can view a poster and their dogs like so, 
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/d13ec7a8-79f9-4d7c-9ee3-a1c4cdd22414)
-
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/a6a6ce60-d119-479e-ade6-3f19baa12013)
 
 
 ## Folders and Organization
