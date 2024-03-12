@@ -49,9 +49,15 @@ And sponsor a dog
 ## Folders and Organization
 
 
-In our github for this application, we have four main folders and one file on our main branch:
+In our github for this application, we have five main folders and one file on our main branch:
 
 Packages:
+* ITR 2:
+> * Deliverable 1 slideshow
+> * UML Diagram
+> * Planning Document 
+> * Updates document containing updates from this iteration
+> * Shortened video interview with customer
 * ITR0:
 > * ITR0: the document contains the intro for this package
 > * Interview_EECS2311_ITR0.pdf: contains the link of the interviews we had with our two customers
@@ -92,6 +98,7 @@ Major Source Code Files:
 * Dog.class
 * DogList.class
 * EnergyLevel.class
+
 
 
 
