@@ -37,7 +37,7 @@ Once you've liked all dogs you will see the following,
 
 Users can also book appointments with dogs
 ![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/270ff8bb-7249-4de8-b1b3-f7657d35ef1c)
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/cc251393-f984-4c12-9073-cda6cb7fbb7e)
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/6a072014-0b24-4016-8b4c-2315e88cd5b0)
 
 And sponsor a dog
 ![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/3216d8e0-9a85-4a39-b60c-18c74d989dea)
