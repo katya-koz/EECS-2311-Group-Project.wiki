@@ -20,19 +20,30 @@ Next you can peruse, like and swipe left and right between the dogs.
 
 
 Your liked dogs appear as so: 
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/f4ec22e4-4d8c-49c7-9314-a56dbc2ac717)
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/e8ee531d-2cfd-4eaf-8fad-67054f6b5cde)
+
 
 
 
 And you can view a poster and their dogs like so, 
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/a6a6ce60-d119-479e-ade6-3f19baa12013)
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/3867902a-07ea-4784-92da-b3d0f205224d)
 
 And select user preferences here, 
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/f9bdcaf1-5d79-4334-a6a7-b90d6f94e538)
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/0f3cc974-22be-4765-b35a-799182e01937)
 
 Once you've liked all dogs you will see the following, 
 
 ![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/f22f1469-1176-4ad1-abd6-5ff463047b13)
+
+Users can also book appointments with dogs
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/270ff8bb-7249-4de8-b1b3-f7657d35ef1c)
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/cc251393-f984-4c12-9073-cda6cb7fbb7e)
+
+And sponsor a dog
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/3216d8e0-9a85-4a39-b60c-18c74d989dea)
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/e656d565-3147-421a-9b57-6e1b48e83a98)
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/d1c3167a-8440-4cf3-a8ea-dfe5a29aac14)
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/139d7834-2829-4151-8257-4acb69caafb9)
 
 
 ## Folders and Organization
