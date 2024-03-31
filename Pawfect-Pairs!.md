@@ -122,5 +122,5 @@ https://lucid.app/lucidchart/de8647f7-5f05-497b-8531-29ee26e8938f/edit?viewport_
 ## User Stories
 Updated user stories can be found here
 
-https://miro.com/app/board/uXjVN0M_CQg=/
+https://docs.google.com/spreadsheets/d/1Dq8ehBI6wbeJzSBOjgHPSfc11V772wXSgLKp8zOfzGU/edit#gid=305809934
 
