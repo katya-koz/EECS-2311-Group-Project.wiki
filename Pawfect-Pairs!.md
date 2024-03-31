@@ -11,25 +11,25 @@
 Pawfect Pairs is a designed to enable prospective dog adopters to view and like dogs. Upon opening, to sign up, press username and password credentials and enter the sign up button. 
  Then enter the credentials again and press log in!
 
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/c77bba9f-2155-4742-8600-2a33e5dec2ff)
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/705a6ec0-6063-41e2-98e8-8a8f95c93336)
 
 
-Next you can peruse, like and swipe left and right between the dogs. 
+Next you can peruse, like and pass between the dogs. You may also undo your previous pass or like by clicking on the green button on the top right. 
 
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/aeb588a4-9e06-44f1-a72d-2fbf0031bb0b)
-
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/9b90bf1a-03b6-43a7-ba02-358479ec9382)
 
 Your liked dogs appear as so: 
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/e8ee531d-2cfd-4eaf-8fad-67054f6b5cde)
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/661b0ad7-16ee-42da-af9e-88748519152d)
+
+You may unlike a liked dog if you wish. You can also see the number of liked dogs at the top.
+
+You can also view a poster and their dogs like so, 
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/15dc8b86-e44a-411b-b482-ab560e434138)
 
 
+And can also select user preferences here, 
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/b729c2e2-2d79-427c-8d9b-3aa85c50f05e)
 
-
-And you can view a poster and their dogs like so, 
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/3867902a-07ea-4784-92da-b3d0f205224d)
-
-And select user preferences here, 
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/0f3cc974-22be-4765-b35a-799182e01937)
 
 Once you've liked all dogs you will see the following, 
 
