@@ -33,18 +33,34 @@ And can also select user preferences here,
 
 Once you've liked all dogs you will see the following, 
 
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/f22f1469-1176-4ad1-abd6-5ff463047b13)
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/0e65b0dd-249e-4b88-9cd4-95e81624151a)
 
-Users can also book appointments with dogs
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/6a072014-0b24-4016-8b4c-2315e88cd5b0)
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/65a61f8e-1754-40af-93e9-091e98cef8dc)
+Apart from the main interface, Pawfect pairs have multiple additional features:
+
+Users can also book, cancel and reschedule appointments with dogs
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/7da2d809-a3dd-4b0b-92a8-3279be3460d5)
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/c2f89147-9e66-4edf-ba8b-1ba38a53b492)
 
 
-And sponsor a dog
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/3216d8e0-9a85-4a39-b60c-18c74d989dea)
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/e656d565-3147-421a-9b57-6e1b48e83a98)
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/d1c3167a-8440-4cf3-a8ea-dfe5a29aac14)
-![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/139d7834-2829-4151-8257-4acb69caafb9)
+Sponsor a dog
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/3cd0bdbd-56b1-4ba5-83be-085d601d82e6)
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/004c1da8-31c0-473d-b885-878f47c7c2dd)
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/0a3102f3-27e9-4a15-8562-190074fe4baa)
+
+Adopt dogs
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/b680a3a3-aafb-4302-aba2-6ac704ba69e1)
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/324efd70-5ace-4945-bfe3-4e4c62be6850)
+
+Rate poster
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/58377a1b-3a38-426e-8dbb-e302cf3e9695)
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/828db27f-bda3-4acd-84ed-596648a0f1c3)
+
+Change username
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/3113abaf-4458-41d9-90f9-c4680beb1dcb)
+
+And sign out
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/69654009/b4d315ce-cc46-4923-b332-5b9b9a567c91)
+
 
 
 ## Folders and Organization
