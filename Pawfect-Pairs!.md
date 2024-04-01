@@ -122,6 +122,7 @@ https://lucid.app/lucidchart/fb4932be-8559-4b62-8f66-adfd7b8a6d0a/edit?viewport_
 https://lucid.app/lucidchart/de8647f7-5f05-497b-8531-29ee26e8938f/edit?viewport_loc=-1015%2C-176%2C2869%2C1327%2C0_0&invitationId=inv_4bae584d-ff4c-43fa-8df0-e71436bbf9ae 
 
 ![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/bd935d4f-4067-4743-8e15-ef796d9ced87)
+![image](https://github.com/Isaiahak/EECS-2311-Group-Project/assets/97921328/2b790623-3c85-4da3-9dd2-f44575e67d60)
 
 ## User Stories
 Updated user stories can be found here
