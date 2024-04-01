@@ -69,6 +69,10 @@ And sign out
 In our github for this application, we have five main folders and one file on our main branch:
 
 Packages:
+* ITR 3:
+> * Deliverable 2 slideshow
+> * UML Diagram
+> * Planning Document
 * ITR 2:
 > * Deliverable 1 slideshow
 > * UML Diagram
