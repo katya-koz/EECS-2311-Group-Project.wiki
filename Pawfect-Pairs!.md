@@ -124,3 +124,6 @@ Updated user stories can be found here
 
 https://docs.google.com/spreadsheets/d/1Dq8ehBI6wbeJzSBOjgHPSfc11V772wXSgLKp8zOfzGU/edit#gid=305809934
 
+## UML
+
+https://lucid.app/lucidchart/9468ce1b-8f0f-4dca-97df-480188da5da6/edit?viewport_loc=-910%2C-1196%2C3212%2C1320%2C0_0&invitationId=inv_e196f7a8-9830-4a0f-b2af-77aa938ee63b
